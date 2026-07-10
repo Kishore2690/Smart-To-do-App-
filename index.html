@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1>Smart To-Do App</h1>
+        </header>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <p id="taskCount">Total Tasks: 0</p>
+            <p id="completedCount">Completed Tasks: 0</p>
+        </section>
+
+        <!-- Input and Controls Section -->
+        <section class="controls">
+                <input type="text" id="taskInput" placeholder="Enter your task" maxlength="20">
+            <div class="button-group">
+                <button id="addBtn" title="Add a new task">Add Task</button>
+                <button id="importantBtn" title="Add an important task">Add Important</button>
+                <button id="themeBtn" title="Toggle dark theme">Toggle Theme</button>
+                <button id="clearAllBtn" title="Clear all tasks">Clear All</button>
+            </div>
+        </section>
+
+        <!-- Task List Section -->
+        <section class="task-section">
+            <ul id="taskList" class="task-list"></ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
